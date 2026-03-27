@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diyar | Veri Bilimi & Yazılım Portfolyosu</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --accent: #38bdf8;
+        }
+        body { 
+            font-family: 'Inter', system-ui, sans-serif; 
+            background-color: var(--bg); 
+            color: var(--text); 
+            margin: 0; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center;
+        }
+        header { 
+            padding: 4rem 2rem; 
+            text-align: center; 
+            max-width: 800px;
+        }
+        h1 { font-size: 3rem; margin-bottom: 0.5rem; color: var(--accent); }
+        .subtitle { font-size: 1.2rem; opacity: 0.8; }
+        .container { width: 90%; max-width: 900px; padding: 20px; }
+        .project-card { 
+            background: var(--card-bg); 
+            padding: 2rem; 
+            border-radius: 12px; 
+            border: 1px solid #334155;
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover { transform: translateY(-5px); border-color: var(--accent); }
+        .tag { 
+            background: #0ea5e9; 
+            color: white; 
+            padding: 4px 12px; 
+            border-radius: 20px; 
+            font-size: 0.8rem; 
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Diyar</h1>
+        <p class="subtitle">Veri Bilimi ve Analitiği Öğrencisi | Full-stack Geliştirici</p>
+        <p>Manisa Celal Bayar Üniversitesi'nde verileri hikayeleştiriyor ve modern web çözümleri üretiyorum.</p>
+    </header>
+    
+    <div class="container">
+        <h2>Öne Çıkan Projelerim</h2>
+        <div class="project-card">
+            <span class="tag">PostgreSQL</span> <span class="tag">E-Ticaret</span>
+            <h3>Razan Home</h3>
+            <p>Mobilya mağazası için geliştirdiğim, veritabanı yönetiminden arayüzüne kadar uçtan uca bir e-ticaret platformu.</p>
+        </div>
+    </div>
+</body>
+</html>
